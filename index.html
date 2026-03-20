@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Jersey+15&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Pixelify+Sans:wght@400..700&family=Sono:wght@200&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
+    <title>Vathos room!</title>
+</head>
+<body>
+    <!--Three.js canvas-->
+    <div class="portfolio">
+        <canvas id="portfolio-canvas"></canvas>
+    </div>
+
+    <!--Loading screen-->
+    <div id="loading" class="loading">
+        <h2>Loading...</h2>
+        <p>Please be patient: this entire webpage was  by a 2d artist on a wheel, he's trying his best!</p>
+    </div>
+
+    <!--Welcome message-->
+    <div id="welcome" class="welcome">
+        <div class="welcome-content">
+            <button id="welcome-exit-button" class="popup-close">&times;</button>
+            <div class="popup-body">
+                    <h2>Hello there,</h2>
+                    <p>Welcome to Vathos digital office! Stay for as long as you'd like :)</p>
+            </div>
+        </div>
+    </div>
+
+    <!--Portfolio Popup-->
+    <div id="popup" class="popup hidden">
+        <div class="popup-content">
+            <button id="popup-exit-button" class="popup-close">&times;</button>
+            <div class="popup-body">
+                <!-- About Me Section -->
+                <section class="portfolio-section" id="about-me">
+                    <h2>About Me</h2>
+                    <div class="about-me-content">
+                        <div class="personal-info">
+                            <p><strong>Username:</strong> Victor</p>
+                            <p><strong>Age:</strong> 21</p>
+                            <p><strong>Nationality:</strong> Nigerian</p>
+                            <p>I'm a 21 year old developer from Nigeria. I really enjoy game development, graphics programming and systems programming. I really hope that, one day, I can make a significant impact in one of these industries.</p>
+                        </div>
+                    </div>
+                </section>
+    
+                <!-- Skills Section -->
+                <section class="portfolio-section" id="skills">
+                    <h2>Technical Skills</h2>
+                    <div class="skills-content">
+                        <div class="skill-category">
+                            <h3>Programming Languages</h3>
+                            <ul>
+                                <li>C/C++</li>
+                                <li>Lua</li>
+                                <li>Zig</li>
+                                <li>Python</li>
+                                <li>Javascript</li>
+                                <li>Java</li>
+                            </ul>
+                        </div>
+                        <div class="skill-category">
+                            <h3>APIs, libraries and frameworks</h3>
+                            <ul>
+                                <li>SDL</li>
+                                <li>OpenGL</li>
+                                <li>Three.js</li>
+                                <li>Raylib</li>
+                        </div>
+                        <div class="skill-category">
+                            <h3>Software and tools</h3>
+                            <ul>
+                                <li>Unreal Engine</li>
+                                <li>Git/Github</li>
+                            </ul>
+                        </div>
+                    </div>
+                </section>
+    
+                <!-- Work Experience Section -->
+                <section class="portfolio-section" id="work-experience">
+                    <h2>Work Experience</h2>
+                    <div class="experience-list">
+                        <div class="experience-item">
+                            <h3>Junior Unreal Engine Developer</h3>
+                            <p><strong>[SECRET COMPANY]</strong> | Feb 2022 - Present</p>
+                            <ul>
+                                <li>Worked with Bleander to perfect this .</li>
+                                <li>Implemented a 3D UI Component system. These components became the company-wide standard for 3D and VR programs.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </section>
+    
+                <!-- Education Section -->
+                <section class="portfolio-section" id="education">
+                    <h2>Education</h2>
+                    <div class="education-list">
+                        <div class="education-item">
+                            <h3>Bachelor's degree in Software Engineering</h3>
+                            <p><strong>University of Nigeria, Nsukka</strong> | 2022 - 2025</p>
+                        </div>
+                    </div>
+                </section>
+    
+                <!-- Projects Section -->
+                <section class="portfolio-section" id="projects">
+                    <h2>Projects</h2>
+                    <div class="project-grid">
+                        <div class="project-card">
+                            <div class="project-image">
+                                <img src="./public/Thumbnail_Arcade.png" alt="Project 1">
+                            </div>
+                            <div class="project-details">
+                                <h3>Digital Arcade Prototype</h3>
+                                <p>Build a prototype for a digital arcade to play minigames on the browser with Three.js, Blender and GameMaker by senior robowin.</p>
+                                <div class="project-links">
+                                    <a href="https://rowobin.github.io/Robins-Digital-Arcade/" target="_blank">View Project</a>
+                                    <a href="https://github.com/Rowobin/Robins-Digital-Arcade" target="_blank">GitHub</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-card">
+                            <div class="project-image">
+                                <img src="./public/Thumbnail_Portfolio.png" alt="Project 1">
+                            </div>
+                            <div class="project-details">
+                                <h3>Interactive 3D Portfolio</h3>
+                                <p>A 3D web portfolio built using Three.js and react.</p>
+                                <div class="project-links">
+                                    <a href="" target="_blank">View Project</a>
+                                    <a href="" target="_blank">GitHub</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-card">
+                            <div class="project-image">
+                                <img src="./public/Thumbnail_Chip8.png" alt="Project 2">
+                            </div>
+                            <div class="project-details">
+                                <h3>CHIP-8 Emulator</h3>
+                                <p>An emulator for a 70s console built with C and SDL by robowin who is a senior.</p>
+                                <div class="project-links">
+                                    <a href="https://github.com/Rowobin/CHIP8-Emulator-C" target="_blank">GitHub</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+    
+                <!-- Contact Section -->
+                <section class="portfolio-section" id="contact">
+                    <h2>Contact Me</h2>
+                    <div class="contact-links">
+                        <div class="contact-item">
+                            <strong>Twitter:</strong> 
+                            <a href="https://x.com/VictorDAnimator" target="_blank">@VictorDAnimator</a>
+                        </div>
+                        <div class="contact-item">
+                            <strong>Discord:</strong> 
+                            rowobin
+                        </div>
+                        <div class="contact-item">
+                            <strong>Email:</strong> 
+                            victorchuks@gmail.com
+                        </div>
+                        <div class="contact-item">
+                            <strong>GitHub:</strong> 
+                            <a href="https://github.com/Rowobin" target="_blank">Vathos</a>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </div>
+
+    <!--Import Three.js-->
+    <script type="importmap">
+        {
+          "imports": {
+            "three": "https://cdn.jsdelivr.net/npm/three@v0.149.0/build/three.module.js",
+            "three/addons/": "https://cdn.jsdelivr.net/npm/three@v0.149.0/examples/jsm/"
+          }
+        }
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/gsap.min.js"></script>
+    <!--Main Script-->
+    <script type="module" src="./main.js"></script>
+</body>
+</html>
